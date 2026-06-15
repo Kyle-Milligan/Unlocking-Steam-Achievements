@@ -1,0 +1,18 @@
+"""Цвета и шрифты интерфейса."""
+
+ACCENT = "#6C5CE7"
+ACCENT_HOVER = "#7F71F0"
+ACCENT_DARK = "#5849C7"
+SUCCESS = "#00B894"
+DANGER = "#FF6B6B"
+WARNING = "#FDCB6E"
+
+BG = "#0F0F12"
+SURFACE = "#18181F"
+SURFACE_2 = "#22222C"
+BORDER = "#2E2E3A"
+TEXT = "#F5F5F7"
+TEXT_MUTED = "#8E8E9A"
+
+FONT_FAMILY = "Segoe UI"
+FONT_MONO = "Cascadia Mono"
